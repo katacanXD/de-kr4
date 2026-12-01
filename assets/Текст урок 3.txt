@@ -1,0 +1,116 @@
+IV. Текст
+Forschen an der RTU MIREA
+Jedes Jahr wird an der RTU MIREA die Internationale Olympiade für
+Fremdsprachen veranstaltet. Seit 2020 werden Studenten aus technischen
+Universitäten eingeladen, die Englisch, Deutsch oder Französisch lernen. Zuerst wird
+ein Wettbewerb durchgeführt, und danach werden für die Teilnehmer Exkursionen
+durch die Labore der Universität organisiert. Die Exkursionen werden in den
+Fremdsprachen geführt.
+In diesem Jahr führten Ilja, Dmitrij und Katharina eine Gruppe von zehn
+Studenten durch die Labore. Die Exkursion wurde auf Deutsch gehalten.
+„Herzlich willkommen an der RTU MIREA!“ begann Ilja. „Heute wird Ihnen
+gezeigt, woran an unserer Universität geforscht wird. Wir besuchen sieben Labore und
+Forschungszentren. Jedes Labor wird von einem von uns vorgestellt.“
+Die Gruppe ging los. Die erste Station war das Labor für Motion Capture.
+Katharina übernahm die Führung: „Hier befinden wir uns im Labor für
+Bewegungserfassung und digitale Animation. Es wurde 2020 eröffnet und war das
+erste vollwertige Motion-Capture-Studio in Russland. Hier wird mit der Technologie
+der Bewegungserfassung gearbeitet. Die Bewegungen und die Mimik von
+Schauspielern werden mit hoher Präzision aufgezeichnet und dann in digitalen
+Modellen von Figuren und Objekten wiedergegeben. Dafür wird professionelle
+168
+Ausrüstung von Vicon und Faceware Technologies verwendet. Seit 2024 wird auch
+ein autonomes System Perception Neuron Studio eingesetzt. Die Technologie wird für
+verschiedene Bereiche adaptiert: für die Filmindustrie, den Sport, die Medizin und die
+Spieleindustrie.“
+Ein Teilnehmer fragte: „Wird die Technologie auch für Kampfsportarten
+verwendet?“
+„Ja, auch dafür!“ antwortete Katharina. „Die Bewegungen von Kampfsportlern
+werden erfasst und in Computerspielen oder Trainingssimulatoren eingesetzt.“
+Die nächste Station war das Labor für immersive Technologien. Dmitrij erklärte:
+„In diesem Labor werden die Möglichkeiten der erweiterten Realität erforscht — das
+heißt virtuelle, erweiterte und gemischte Realität. Hier werden VR-Umgebungen und
+AR-Anwendungen entwickelt. Außerdem werden Operatoren in simulierten
+Bedingungen trainiert — sowohl individuell als auch in Gruppen. Dabei wird auch
+taktiles Feedback getestet. Dafür werden spezielle TACTOT-Anzüge benutzt.“
+Dmitrij zeigte auf die Ausrüstung: „Das Labor ist mit modernen VR-Brillen
+ausgestattet: Oculus Quest, HTC Vive Pro Eye, HTC Vive Cosmos. Für erweiterte
+Realität werden Epson Moverio, Magic Leap One und Microsoft HoloLens 2
+verwendet.“
+„Darf man die Brillen ausprobieren?“ fragte eine Teilnehmerin.
+„Leider nicht während der Exkursion“, sagte Dmitrij. „Aber beim Tag der offenen
+Tür wird das ermöglicht.“
+Die Gruppe ging weiter zum interinstitutionellen Lehr- und Forschungszentrum
+„Industrie 4.0: Digitale robotergestützte Produktion“. Ilja übernahm: „Dieses Zentrum
+vereint vier Labore, in denen die Technologien der Fabriken der Zukunft erforscht
+werden.“
+„Im ersten Labor — dem Labor für digitale robotergestützte
+Produktionstechnologien — werden Operationen an Roboterzellen projektiert und
+programmiert. Hier wird mit CAD-Systemen für CNC-Maschinen und mit SCADA-
+Systemen gearbeitet. Das Labor ist mit acht Industrierobotern, zwei robotergestützten
+Lagern und vier CNC-Maschinen ausgestattet.“
+„Im zweiten Labor werden Steuerungssysteme auf moderner Elementbasis
+projektiert. Software wird mit Echtzeit-Betriebssystemen erstellt. Hier stehen acht
+Stände mit speicherprogrammierbaren Steuerungen, Servoantrieben und
+Sicherheitssystemen.“
+„Im dritten Labor werden informations- und messtechnische Geräte für
+industrielle Steuerungssysteme untersucht. Dazu gehören Bildverarbeitungssysteme,
+Kraft-Momenten-Sensoren, Trägheitsnavigationssysteme und Abstandssensoren.“
+169
+„Und im vierten Labor werden Roboterkomplexe mathematisch modelliert und
+virtuelle Zwillinge von Produktionsanlagen erstellt. Hier kann die gesamte Fabrik am
+Computer simuliert werden, bevor sie in der Realität gebaut wird.“
+„Gleichzeitig können hier 16 bis 20 Studenten ausgebildet werden“, fügte Ilja hinzu.
+Die nächste Station war die Laborgruppe für intelligente Robotersysteme. Dmitrij
+erklärte: „In diesem interdisziplinären Labor werden komplexe Steuerungsalgorithmen
+für Roboter entwickelt — für Boden-, Luft- und Weltraumroboter. Außerdem wird
+Software für die koordinierte Arbeit von Robotergruppen erstellt. Das nennt man
+Multiagentensysteme. Auch digitales Prototyping wird hier betrieben — dafür werden
+CNC-Maschinen und 3D-Drucker eingesetzt.“
+Dann besuchte die Gruppe das Lehr- und Produktionszentrum für innovative
+Technologien in der Mikroelektronik. Katharina erklärte: „Hier werden technologische
+Prozesse für die Herstellung mikroelektronischer Bauteile auf Leiterplatten entwickelt
+und optimiert. Ein wichtiges Forschungsthema ist die Zuverlässigkeit von
+Lötverbindungen für Geräte, die unter extremen Bedingungen arbeiten müssen — zum
+Beispiel im hohen Norden oder unter Einwirkung schädlicher Faktoren.“
+„Das Zentrum ist mit robotergestützter Ausrüstung ausgestattet, die von einem
+verteilten Steuerungssystem DCS APROL gesteuert wird. Es gibt eine Linie für
+Oberflächenmontage und Arbeitsplätze für manuelle Montage und Reparatur.“
+Die sechste Station war der Lehr- und Forschungskomplex für
+Weltraummonitoring — der sogenannte „Kosmozentr“. Ilja erzählte begeistert: „Das
+ist einer meiner Lieblingsorte an der Universität! Hier wird die Fernerkundung der
+Erde aus dem Weltraum erforscht. Der Zustand von Raumfahrzeugen im erdnahen
+Raum wird überwacht. Außerdem wird an Radarlokation, Radionavigation und
+kosmischen Kommunikationssystemen geforscht. Auch die Umwelt und der Weltraum
+werden von hier aus beobachtet.“
+„Der Kosmozentr ist mit Roskosmos und den Systemen zur Kontrolle der
+Satellitengruppe integriert. Zum Zentrum gehören vier Lehr- und zwei
+Forschungslabore. Die Labore sind mit Hochfrequenzgeneratoren,
+Spektrumanalysatoren und Software-Hardware-Komplexen für das Prototyping von
+Funkkommunikationsmitteln ausgestattet.“
+Die letzte Station war die Megalaborgruppe für Cyberbedrohungsforschung. Ilja
+war besonders stolz, denn hier studierte er selbst. „Diese Megalaborgruppe wurde
+gemeinsam mit dem Unternehmen BI.ZONE gegründet. Hier wird der gesamte Zyklus
+der Cybersicherheit abgedeckt.“
+„Im Cyberpolygon werden Cyberangriffe modelliert, Penetrationstests
+durchgeführt und Verfahren zur Reaktion auf Sicherheitsvorfälle trainiert.“
+170
+„In der Laborgruppe für KI-Cybersicherheitstests werden Schwachstellen in
+Systemen der künstlichen Intelligenz gesucht. KI-Modelle werden geschützt, und die
+Vertraulichkeit von Daten wird sichergestellt. Dafür werden leistungsstarke Computer
+mit Grafikbeschleunigern eingesetzt.“
+„Und in der Laborgruppe für Analyse und Entwicklung geschützter Software
+wird nach dem DevSecOps-Prinzip gearbeitet. Schwachstellen werden mit SAST- und
+DAST-Methoden gesucht. Hier wird angriffsresistente Software entwickelt. Die
+Labore sind mit Code-Analysatoren, Plattformen für dynamisches Testen und Ständen
+für Reverse Engineering von Schadsoftware ausgestattet.“
+Die Exkursion war zu Ende. Die Teilnehmer applaudierten.
+„Vielen Dank für die interessante Führung!“ sagte ein Student aus Nowosibirsk.
+„Ich bin beeindruckt. An der RTU MIREA wird wirklich auf höchstem Niveau
+geforscht.“
+„Ja, und alles wurde so gut auf Deutsch erklärt!“ fügte eine Studentin aus Kasan
+hinzu. „Ich habe fast alles verstanden.“
+Katharina lächelte: „Das freut mich sehr! Wenn Sie Fragen haben, können Sie
+uns jederzeit ansprechen.“
+Ilja, Dmitrij und Katharina waren zufrieden. Die Exkursion war gut gelaufen.
+Und bald würden die Ergebnisse der Olympiade bekanntgegeben werden.
