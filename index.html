@@ -384,16 +384,38 @@ kbd {
   font-weight: 600;
   line-height: 1.2;
   white-space: nowrap;
-  transition: color 150ms ease, border-color 150ms ease;
+  transition: color 180ms ease;
+}
+
+.tab::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 300ms cubic-bezier(0.22, 0.8, 0.24, 1);
 }
 
 .tab:hover {
   color: var(--ink);
 }
 
+.tab:hover::after {
+  transform: scaleX(0.34);
+}
+
 .tab[aria-selected="true"] {
-  border-bottom-color: var(--ink);
   color: var(--ink);
+}
+
+.tab[aria-selected="true"]::after,
+.tab[aria-selected="true"]:hover::after {
+  transform: scaleX(1);
 }
 
 .tab-label-short {
@@ -428,6 +450,25 @@ kbd {
   display: none;
 }
 
+#themeToggle.is-toggling .icon {
+  animation: theme-turn 420ms cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+@keyframes theme-turn {
+  0% {
+    opacity: 0.2;
+    transform: rotate(-55deg) scale(0.65);
+  }
+  62% {
+    opacity: 1;
+    transform: rotate(9deg) scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
 /* ============================================================
    Page shell
    ============================================================ */
@@ -439,17 +480,17 @@ kbd {
 }
 
 .tab-panel {
-  animation: panel-in 240ms ease-out both;
+  animation: panel-in 360ms cubic-bezier(0.22, 0.78, 0.24, 1) both;
 }
 
 @keyframes panel-in {
   from {
     opacity: 0;
-    transform: translateY(5px);
+    transform: translateY(10px) scale(0.996);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(0) scale(1);
   }
 }
 
@@ -708,6 +749,18 @@ kbd {
   font-size: 11.5px;
   font-weight: 650;
   white-space: nowrap;
+  animation: badge-pop 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes badge-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .hard-badge .icon {
@@ -961,6 +1014,7 @@ kbd {
   font-size: 10.5px;
   font-variant-numeric: tabular-nums;
   text-align: center;
+  transition: background-color 200ms ease, color 200ms ease;
 }
 
 .filter-chip[aria-pressed="true"] .filter-count {
@@ -1007,7 +1061,7 @@ kbd {
   display: block;
   width: 0;
   height: 100%;
-  transition: width 300ms ease;
+  transition: width 480ms cubic-bezier(0.22, 0.8, 0.24, 1);
 }
 
 .progress-seg + .progress-seg {
@@ -1134,17 +1188,15 @@ kbd {
     var(--paper-rule) 34px
   );
   box-shadow: var(--shadow-md);
+  transform-origin: center center;
+  transition: background-color 260ms ease, border-color 260ms ease, box-shadow 260ms ease;
 }
 
-.flashcard::before {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  top: 0;
-  bottom: 0;
-  left: clamp(22px, 4.3vw, 44px);
-  width: 1px;
-  background: color-mix(in srgb, var(--accent) 20%, transparent);
+.flashcard.is-flipping {
+  will-change: transform, height, opacity;
+}
+
+.flashcard.is-flipping .card-face {
   pointer-events: none;
 }
 
@@ -1616,6 +1668,22 @@ kbd {
 
 .rating-btn[aria-pressed="true"] .rating-check {
   display: block;
+  animation: check-pop 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes check-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.35);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .rating-key {
@@ -2239,6 +2307,7 @@ kbd {
 }
 
 .live-score strong {
+  display: inline-block;
   color: var(--score-fg);
   font-family: var(--font-read);
   font-size: 42px;
@@ -2246,6 +2315,7 @@ kbd {
   letter-spacing: -0.045em;
   line-height: 0.95;
   font-variant-numeric: tabular-nums;
+  transform-origin: left bottom;
 }
 
 .live-score span {
@@ -3159,6 +3229,7 @@ kbd {
   background: var(--good-soft);
   color: var(--good);
   box-shadow: inset 0 0 0 1px var(--good);
+  animation: option-pop 340ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .option-btn.is-correct .option-letter {
@@ -3171,6 +3242,13 @@ kbd {
   background: var(--bad-soft);
   color: var(--bad);
   box-shadow: inset 0 0 0 1px var(--bad);
+  animation: option-pop 340ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes option-pop {
+  0% { transform: scale(1); }
+  42% { transform: scale(1.018); }
+  100% { transform: scale(1); }
 }
 
 .option-btn.is-wrong .option-letter {
@@ -3184,12 +3262,18 @@ kbd {
 
 .blitz-feedback {
   margin-top: 16px;
-  animation: feedback-in 180ms ease-out both;
+  animation: feedback-in 300ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 @keyframes feedback-in {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .feedback-inner {
@@ -3913,10 +3997,6 @@ kbd {
     font-size: 18px;
   }
 
-  .flashcard::before {
-    display: none;
-  }
-
   .card-face {
     padding: 19px 16px;
   }
@@ -4381,6 +4461,113 @@ kbd {
 }
 
 /* ============================================================
+   Motion accents
+   ============================================================ */
+body,
+.app-header,
+.app-footer,
+.cheat-paper,
+.result-main,
+.result-side,
+.blitz-card,
+.blitz-result-main,
+.blitz-result-stats,
+.prep-top,
+.prep-note,
+.exam-card,
+.scoreboard,
+.ticket-preview,
+.rules-disclosure {
+  transition: background-color 280ms ease, border-color 280ms ease, color 280ms ease;
+}
+
+#examRoot > *,
+#blitzRoot > * {
+  animation: content-rise 440ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+}
+
+#examRoot > *:nth-child(2) {
+  animation-delay: 45ms;
+}
+
+#examRoot > *:nth-child(3) {
+  animation-delay: 85ms;
+}
+
+#examRoot > *:nth-child(n + 4) {
+  animation-delay: 120ms;
+}
+
+@keyframes content-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-score,
+.blitz-result-score strong {
+  animation: score-reveal 560ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes score-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.82);
+  }
+  62% {
+    opacity: 1;
+    transform: translateY(0) scale(1.035);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.exam-timer.is-urgent .timer-digits {
+  animation: timer-throb 1.15s ease-in-out infinite;
+}
+
+.exam-timer.is-urgent .live-dot {
+  animation: live-dot-pulse 1.15s ease-in-out infinite;
+}
+
+@keyframes timer-throb {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.018);
+  }
+}
+
+@keyframes live-dot-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 14%, transparent);
+  }
+  50% {
+    transform: scale(1.18);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--bad) 8%, transparent);
+  }
+}
+
+.empty-state,
+.cheat-table,
+.cheat-empty {
+  animation: content-rise 380ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+}
+
+/* ============================================================
    Motion preferences
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
@@ -4412,6 +4599,13 @@ kbd {
   @page {
     size: A4 portrait;
     margin: 10mm 9mm 12mm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
   }
 
   html,
@@ -5127,6 +5321,42 @@ kbd {
     }, 30);
   }
 
+  function pulseElement(element, scale, duration) {
+    if (!element || reduceMotion.matches || typeof element.animate !== "function") return;
+    const targetScale = scale || 1.08;
+    try {
+      element.animate(
+        [
+          { transform: "scale(1)" },
+          { transform: "scale(" + targetScale + ")" },
+          { transform: "scale(1)" }
+        ],
+        { duration: duration || 280, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" }
+      );
+    } catch (error) {}
+  }
+
+  function animateCardEntrance(card) {
+    if (!card || reduceMotion.matches || typeof card.animate !== "function") return;
+    try {
+      if (card.__entranceAnimation) {
+        card.__entranceAnimation.cancel();
+        card.__entranceAnimation = null;
+      }
+      const animation = card.animate(
+        [
+          { opacity: 0, transform: "translateY(10px) scale(0.996)" },
+          { opacity: 1, transform: "translateY(0) scale(1)" }
+        ],
+        { duration: 320, easing: "cubic-bezier(0.22, 0.8, 0.24, 1)" }
+      );
+      card.__entranceAnimation = animation;
+      animation.onfinish = function () {
+        if (card.__entranceAnimation === animation) card.__entranceAnimation = null;
+      };
+    } catch (error) {}
+  }
+
   function lessonBadge(question) {
     const meta = LESSON_META[question.lesson];
     return '<span class="lesson-badge lesson-' + question.lesson + '"><span class="badge-dot" aria-hidden="true"></span>' +
@@ -5320,6 +5550,12 @@ kbd {
     const next = current === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
     applyThemeUI();
+    dom.themeToggle.classList.remove("is-toggling");
+    void dom.themeToggle.offsetWidth;
+    dom.themeToggle.classList.add("is-toggling");
+    window.setTimeout(function () {
+      dom.themeToggle.classList.remove("is-toggling");
+    }, 460);
     try {
       localStorage.setItem(THEME_KEY, next);
     } catch (error) {}
@@ -5894,10 +6130,14 @@ kbd {
     dom.pagerNext.disabled = list.length < 2;
   }
 
-  function renderCardSurface() {
+  let cardFlipBusy = false;
+
+  function renderCardSurface(options) {
+    const settings = options || {};
     const list = getVisibleCards();
     const current = ensureCurrent(list);
     renderCollectionMeta(list);
+    cardFlipBusy = false;
 
     if (!current) {
       dom.flashcardMount.innerHTML = emptyCardHTML();
@@ -5909,6 +6149,9 @@ kbd {
     dom.flashcardMount.innerHTML = cardHTML(current);
     dom.ratingZone.hidden = false;
     updateRatingControls();
+    if (settings.animate !== false) {
+      animateCardEntrance($(".flashcard", dom.flashcardMount));
+    }
   }
 
   function renderCardsPage() {
@@ -5937,34 +6180,117 @@ kbd {
 
   function flipCurrentCard() {
     const card = $(".flashcard", dom.flashcardMount);
-    if (!card) return;
+    if (!card || cardFlipBusy) return;
     const front = $(".card-front", card);
     const back = $(".card-back", card);
     if (!front || !back) return;
 
-    state.cards.flipped = !state.cards.flipped;
-    front.hidden = state.cards.flipped;
-    back.hidden = !state.cards.flipped;
+    const questionId = card.dataset.qid;
+    const willFlip = !state.cards.flipped;
 
-    if (!reduceMotion.matches) {
-      const face = state.cards.flipped ? back : front;
+    if (reduceMotion.matches || typeof card.animate !== "function") {
+      state.cards.flipped = willFlip;
+      front.hidden = willFlip;
+      back.hidden = !willFlip;
+      if (willFlip) {
+        const backRect = back.getBoundingClientRect();
+        if (backRect.top < 74) scrollToNode(card, 86);
+      }
+      return;
+    }
+
+    state.cards.flipped = willFlip;
+    cardFlipBusy = true;
+    card.classList.add("is-flipping");
+
+    if (card.__entranceAnimation) {
       try {
-        face.animate(
+        card.__entranceAnimation.cancel();
+      } catch (error) {}
+      card.__entranceAnimation = null;
+    }
+
+    const outgoing = willFlip ? front : back;
+    const incoming = willFlip ? back : front;
+    const direction = willFlip ? 1 : -1;
+    const oldHeight = card.offsetHeight;
+    card.style.height = oldHeight + "px";
+
+    let outAnimation;
+    try {
+      outAnimation = card.animate(
+        [
+          { opacity: 1, transform: "perspective(1600px) rotateY(0deg) scale(1)" },
+          { opacity: 0.24, transform: "perspective(1600px) rotateY(" + (-88 * direction) + "deg) scale(0.992)" }
+        ],
+        { duration: 150, easing: "cubic-bezier(0.42, 0.02, 0.68, 0.46)", fill: "forwards" }
+      );
+    } catch (error) {
+      state.cards.flipped = willFlip;
+      front.hidden = willFlip;
+      back.hidden = !willFlip;
+      cardFlipBusy = false;
+      card.style.height = "";
+      card.classList.remove("is-flipping");
+      return;
+    }
+
+    outAnimation.finished.catch(function () {});
+
+    let inAnimation = null;
+    let swapped = false;
+
+    function beginSwap() {
+      if (swapped) return;
+      swapped = true;
+      if (!card.isConnected || state.cards.currentId !== questionId) {
+        cardFlipBusy = false;
+        return;
+      }
+
+      outgoing.hidden = true;
+      incoming.hidden = false;
+      card.style.height = "auto";
+      const newHeight = Math.max(card.offsetHeight, 190);
+      card.style.height = oldHeight + "px";
+      void card.offsetHeight;
+      card.style.transition = "height 300ms cubic-bezier(0.22, 0.8, 0.24, 1)";
+      card.style.height = newHeight + "px";
+
+      try {
+        inAnimation = card.animate(
           [
-            { opacity: 0, transform: "translateY(5px)" },
-            { opacity: 1, transform: "translateY(0)" }
+            { opacity: 0.24, transform: "perspective(1600px) rotateY(" + (88 * direction) + "deg) scale(0.992)" },
+            { opacity: 1, transform: "perspective(1600px) rotateY(0deg) scale(1)" }
           ],
-          { duration: 180, easing: "cubic-bezier(.2,.7,.3,1)" }
+          { duration: 300, easing: "cubic-bezier(0.2, 0.8, 0.22, 1)", fill: "both" }
         );
       } catch (error) {}
+
+      window.setTimeout(function () {
+        if (!card.isConnected || state.cards.currentId !== questionId) {
+          cardFlipBusy = false;
+          return;
+        }
+        card.classList.remove("is-flipping");
+        card.style.height = "";
+        card.style.transition = "";
+        try {
+          outAnimation.cancel();
+        } catch (error) {}
+        try {
+          if (inAnimation) inAnimation.cancel();
+        } catch (error) {}
+        cardFlipBusy = false;
+
+        if (state.cards.flipped) {
+          const backRect = back.getBoundingClientRect();
+          if (backRect.top < 74) scrollToNode(card, 86);
+        }
+      }, 330);
     }
 
-    if (state.cards.flipped) {
-      const backRect = back.getBoundingClientRect();
-      if (backRect.top < 74) {
-        scrollToNode(card, 86);
-      }
-    }
+    window.setTimeout(beginSwap, 165);
   }
 
   function setCardTier(tier) {
@@ -5972,7 +6298,7 @@ kbd {
     if (state.cards.tier === tier) return;
     stopSpeech();
     state.cards.tier = tier;
-    renderCardSurface();
+    renderCardSurface({ animate: false });
     const target = $('[data-tier="' + tier + '"]', dom.flashcardMount);
     if (target) target.focus({ preventScroll: true });
   }
@@ -6472,13 +6798,21 @@ kbd {
     const fill = $("#examScoreFill", dom.examRoot);
     const answeredEl = $("#examAnswered", dom.examRoot);
     const announcer = $("#examScoreAnnouncer", dom.examRoot);
+    const scoreText = formatScore(scaled);
 
-    if (scaledEl) scaledEl.textContent = formatScore(scaled);
+    if (scaledEl) {
+      const previous = scaledEl.dataset.scoreValue;
+      if (previous !== undefined && previous !== scoreText) {
+        pulseElement(scaledEl, 1.09, 300);
+      }
+      scaledEl.textContent = scoreText;
+      scaledEl.dataset.scoreValue = scoreText;
+    }
     if (rawEl) rawEl.textContent = raw + " / " + maxRaw;
     if (fill) fill.style.width = Math.max(0, Math.min(100, (scaled / 15) * 100)) + "%";
     if (answeredEl) answeredEl.textContent = answered + " из " + state.exam.ticket.length;
     if (announcer) {
-      announcer.textContent = "Баллы: " + formatScore(scaled) + " из 15. Оценено вопросов: " + answered + " из " + state.exam.ticket.length + ".";
+      announcer.textContent = "Баллы: " + scoreText + " из 15. Оценено вопросов: " + answered + " из " + state.exam.ticket.length + ".";
     }
   }
 
@@ -6581,6 +6915,7 @@ kbd {
       $$("[data-score]", card).forEach(function (button) {
         button.setAttribute("aria-pressed", String(Number(button.dataset.score) === value));
       });
+      pulseElement($('[data-score="' + value + '"]', card), 1.12, 240);
     }
     updateExamScoreboard();
   }
@@ -6951,6 +7286,8 @@ kbd {
     if (scoreEl) scoreEl.textContent = game.score;
     if (streakEl) streakEl.textContent = game.streak;
     if (nextStreak) nextStreak.textContent = game.streak;
+    pulseElement(scoreEl, 1.16, 270);
+    pulseElement(streakEl, 1.18, 270);
 
     const streakItem = $(".hud-item--streak", dom.blitzRoot);
     if (streakItem && !reduceMotion.matches) {
