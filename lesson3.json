@@ -5,7 +5,12 @@
     "number": 1,
     "question": "Was wird jedes Jahr an der RTU MIREA veranstaltet?",
     "question_ru": "Что ежегодно проводится в РТУ МИРЭА?",
-    "anchors": ["jedes Jahr", "wird veranstaltet", "Internationale Olympiade", "Fremdsprachen"],
+    "anchors": [
+      "jedes Jahr",
+      "wird veranstaltet",
+      "Internationale Olympiade",
+      "Fremdsprachen"
+    ],
     "short_answer": "Jedes Jahr wird an der RTU MIREA die Internationale Olympiade für Fremdsprachen veranstaltet.",
     "full_answer": "Jedes Jahr wird an der RTU MIREA die Internationale Olympiade für Fremdsprachen veranstaltet. Seit 2020 werden dazu Studenten aus technischen Universitäten eingeladen, die Englisch, Deutsch oder Französisch lernen. Zuerst wird ein Wettbewerb durchgeführt. Danach werden für die Teilnehmer Exkursionen durch die Labore der Universität organisiert.",
     "full_answer_ru": "Каждый год в РТУ МИРЭА проводится Международная олимпиада по иностранным языкам. С 2020 года к ней приглашаются студенты технических вузов, изучающие английский, немецкий или французский язык. Сначала проводится конкурс. Затем для участников организуются экскурсии по лабораториям университета.",
@@ -15,7 +20,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Jedes Jahr ___ an der RTU MIREA die Internationale Olympiade für Fremdsprachen veranstaltet.",
     "cloze_answer": "wird",
-    "cloze_options": ["wird", "werden", "wurde", "ist"]
+    "cloze_options": [
+      "wird",
+      "werden",
+      "wurde",
+      "ist"
+    ],
+    "short_answer_ru": "Каждый год в РТУ МИРЭА проводится Международная олимпиада по иностранным языкам."
   },
   {
     "id": "L3_Q2",
@@ -23,7 +34,11 @@
     "number": 2,
     "question": "Seit wann wird die Olympiade durchgeführt?",
     "question_ru": "С какого года проводится олимпиада?",
-    "anchors": ["seit 2020", "werden eingeladen", "technische Universitäten"],
+    "anchors": [
+      "seit 2020",
+      "werden eingeladen",
+      "technische Universitäten"
+    ],
     "short_answer": "Seit 2020 werden zur Olympiade Studenten aus technischen Universitäten eingeladen.",
     "full_answer": "Die Internationale Olympiade für Fremdsprachen wird jedes Jahr an der RTU MIREA veranstaltet. Seit 2020 werden dazu Studenten aus technischen Universitäten eingeladen. Zuerst wird ein Wettbewerb durchgeführt, danach folgen Exkursionen durch die Labore. Die Exkursionen werden in den Fremdsprachen geführt.",
     "full_answer_ru": "Международная олимпиада по иностранным языкам проводится в РТУ МИРЭА каждый год. С 2020 года к ней приглашаются студенты технических вузов. Сначала проводится конкурс, затем следуют экскурсии по лабораториям. Экскурсии проводятся на иностранных языках.",
@@ -33,7 +48,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Seit ___ werden Studenten aus technischen Universitäten eingeladen.",
     "cloze_answer": "2020",
-    "cloze_options": ["2020", "2018", "2022", "2024"]
+    "cloze_options": [
+      "2020",
+      "2018",
+      "2022",
+      "2024"
+    ],
+    "short_answer_ru": "С 2020 года к олимпиаде приглашают студентов технических вузов."
   },
   {
     "id": "L3_Q3",
@@ -41,7 +62,12 @@
     "number": 3,
     "question": "Welche Sprachen lernen die eingeladenen Studenten?",
     "question_ru": "Какие языки изучают приглашённые студенты?",
-    "anchors": ["Englisch", "Deutsch", "Französisch", "lernen"],
+    "anchors": [
+      "Englisch",
+      "Deutsch",
+      "Französisch",
+      "lernen"
+    ],
     "short_answer": "Die eingeladenen Studenten lernen Englisch, Deutsch oder Französisch.",
     "full_answer": "Zu der Olympiade werden Studenten aus technischen Universitäten eingeladen. Diese Studenten lernen Englisch, Deutsch oder Französisch. Die Exkursionen durch die Labore werden in den Fremdsprachen geführt. In diesem Jahr wurde die Exkursion auf Deutsch gehalten.",
     "full_answer_ru": "К олимпиаде приглашаются студенты технических вузов. Эти студенты изучают английский, немецкий или французский язык. Экскурсии по лабораториям проводятся на иностранных языках. В этом году экскурсия проводилась на немецком языке.",
@@ -51,7 +77,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Die eingeladenen Studenten lernen Englisch, Deutsch oder ___.",
     "cloze_answer": "Französisch",
-    "cloze_options": ["Französisch", "Spanisch", "Italienisch", "Russisch"]
+    "cloze_options": [
+      "Französisch",
+      "Spanisch",
+      "Italienisch",
+      "Russisch"
+    ],
+    "short_answer_ru": "Приглашённые студенты изучают английский, немецкий или французский язык."
   },
   {
     "id": "L3_Q4",
@@ -59,7 +91,12 @@
     "number": 4,
     "question": "Was wird nach dem Wettbewerb für die Teilnehmer organisiert?",
     "question_ru": "Что организуется для участников после конкурса?",
-    "anchors": ["nach dem Wettbewerb", "werden organisiert", "Exkursionen", "Labore"],
+    "anchors": [
+      "nach dem Wettbewerb",
+      "werden organisiert",
+      "Exkursionen",
+      "Labore"
+    ],
     "short_answer": "Nach dem Wettbewerb werden für die Teilnehmer Exkursionen durch die Labore der Universität organisiert.",
     "full_answer": "Zuerst wird ein Wettbewerb durchgeführt. Danach werden für die Teilnehmer Exkursionen durch die Labore der Universität organisiert. Die Exkursionen werden in den Fremdsprachen geführt. In diesem Jahr führten Ilja, Dmitrij und Katharina eine Gruppe von zehn Studenten durch die Labore.",
     "full_answer_ru": "Сначала проводится конкурс. Затем для участников организуются экскурсии по лабораториям университета. Экскурсии проводятся на иностранных языках. В этом году Илья, Дмитрий и Катарина провели группу из десяти студентов по лабораториям.",
@@ -69,7 +106,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Nach dem ___ werden Exkursionen durch die Labore organisiert.",
     "cloze_answer": "Wettbewerb",
-    "cloze_options": ["Wettbewerb", "Unterricht", "Konzert", "Semester"]
+    "cloze_options": [
+      "Wettbewerb",
+      "Unterricht",
+      "Konzert",
+      "Semester"
+    ],
+    "short_answer_ru": "После конкурса для участников организуют экскурсии по лабораториям университета."
   },
   {
     "id": "L3_Q5",
@@ -77,7 +120,11 @@
     "number": 5,
     "question": "In welcher Sprache wurde die Exkursion gehalten?",
     "question_ru": "На каком языке проводилась экскурсия?",
-    "anchors": ["auf Deutsch", "wurde gehalten", "Gruppe von zehn Studenten"],
+    "anchors": [
+      "auf Deutsch",
+      "wurde gehalten",
+      "Gruppe von zehn Studenten"
+    ],
     "short_answer": "Die Exkursion wurde auf Deutsch gehalten.",
     "full_answer": "In diesem Jahr führten Ilja, Dmitrij und Katharina eine Gruppe von zehn Studenten durch die Labore. Die Exkursion wurde auf Deutsch gehalten. Ilja begrüßte die Gruppe mit den Worten: „Herzlich willkommen an der RTU MIREA!“ Jedes Labor wurde von einem der drei Studenten vorgestellt.",
     "full_answer_ru": "В этом году Илья, Дмитрий и Катарина провели группу из десяти студентов по лабораториям. Экскурсия проводилась на немецком языке. Илья приветствовал группу словами: «Добро пожаловать в РТУ МИРЭА!» Каждую лабораторию представлял один из трёх студентов.",
@@ -87,7 +134,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Die Exkursion ___ auf Deutsch gehalten.",
     "cloze_answer": "wurde",
-    "cloze_options": ["wurde", "wird", "war", "hat"]
+    "cloze_options": [
+      "wurde",
+      "wird",
+      "war",
+      "hat"
+    ],
+    "short_answer_ru": "Экскурсия проводилась на немецком языке."
   },
   {
     "id": "L3_Q6",
@@ -95,7 +148,12 @@
     "number": 6,
     "question": "Wie viele Studenten waren in der Gruppe?",
     "question_ru": "Сколько студентов было в группе?",
-    "anchors": ["zehn Studenten", "Gruppe", "waren", "Exkursion"],
+    "anchors": [
+      "zehn Studenten",
+      "Gruppe",
+      "waren",
+      "Exkursion"
+    ],
     "short_answer": "In der Gruppe waren zehn Studenten.",
     "full_answer": "In diesem Jahr führten Ilja, Dmitrij und Katharina eine Gruppe von zehn Studenten durch die Labore. Die Exkursion wurde auf Deutsch gehalten. Ilja begrüßte die Gruppe und erklärte den Ablauf. Die Gruppe besuchte sieben Labore und Forschungszentren.",
     "full_answer_ru": "В этом году Илья, Дмитрий и Катарина провели группу из десяти студентов по лабораториям. Экскурсия проводилась на немецком языке. Илья приветствовал группу и объяснил план. Группа посетила семь лабораторий и исследовательских центров.",
@@ -105,7 +163,13 @@
     "best_for_3pts": false,
     "cloze_sentence": "In der Gruppe ___ zehn Studenten.",
     "cloze_answer": "waren",
-    "cloze_options": ["waren", "war", "sind", "wurden"]
+    "cloze_options": [
+      "waren",
+      "war",
+      "sind",
+      "wurden"
+    ],
+    "short_answer_ru": "В группе было десять студентов."
   },
   {
     "id": "L3_Q7",
@@ -113,7 +177,11 @@
     "number": 7,
     "question": "Wie viele Labore und Forschungszentren wurden besucht?",
     "question_ru": "Сколько лабораторий и исследовательских центров было посещено?",
-    "anchors": ["sieben", "wurden besucht", "Labore und Forschungszentren"],
+    "anchors": [
+      "sieben",
+      "wurden besucht",
+      "Labore und Forschungszentren"
+    ],
     "short_answer": "Es wurden sieben Labore und Forschungszentren besucht.",
     "full_answer": "Ilja sagte zu Beginn: „Wir besuchen sieben Labore und Forschungszentren.“ Die Gruppe ging dann von Station zu Station. Insgesamt wurden sieben Labore und Forschungszentren besucht. Jedes Labor wurde von einem der drei Studenten vorgestellt.",
     "full_answer_ru": "В начале Илья сказал: «Мы посетим семь лабораторий и исследовательских центров». Затем группа переходила от станции к станции. Всего было посещено семь лабораторий и исследовательских центров. Каждую лабораторию представлял один из трёх студентов.",
@@ -123,7 +191,13 @@
     "best_for_3pts": false,
     "cloze_sentence": "Insgesamt ___ sieben Labore und Forschungszentren besucht.",
     "cloze_answer": "wurden",
-    "cloze_options": ["wurden", "wurde", "werden", "sind"]
+    "cloze_options": [
+      "wurden",
+      "wurde",
+      "werden",
+      "sind"
+    ],
+    "short_answer_ru": "Были посещены семь лабораторий и исследовательских центров."
   },
   {
     "id": "L3_Q8",
@@ -131,7 +205,12 @@
     "number": 8,
     "question": "Wann wurde das Motion-Capture-Studio eröffnet?",
     "question_ru": "Когда была открыта студия Motion Capture?",
-    "anchors": ["2020", "wurde eröffnet", "erstes vollwertiges Studio", "Russland"],
+    "anchors": [
+      "2020",
+      "wurde eröffnet",
+      "erstes vollwertiges Studio",
+      "Russland"
+    ],
     "short_answer": "Das Motion-Capture-Studio wurde 2020 eröffnet.",
     "full_answer": "Die erste Station war das Labor für Motion Capture. Es wurde 2020 eröffnet und war das erste vollwertige Motion-Capture-Studio in Russland. Hier wird mit der Technologie der Bewegungserfassung gearbeitet. Die Bewegungen und die Mimik von Schauspielern werden mit hoher Präzision aufgezeichnet.",
     "full_answer_ru": "Первой станцией была лаборатория Motion Capture. Она была открыта в 2020 году и стала первой полноценной студией захвата движения в России. Здесь работают с технологией захвата движения. Движения и мимика актёров фиксируются с высокой точностью.",
@@ -141,7 +220,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Das Motion-Capture-Studio wurde ___ eröffnet.",
     "cloze_answer": "2020",
-    "cloze_options": ["2020", "2024", "2018", "2022"]
+    "cloze_options": [
+      "2020",
+      "2024",
+      "2018",
+      "2022"
+    ],
+    "short_answer_ru": "Студия Motion Capture была открыта в 2020 году."
   },
   {
     "id": "L3_Q9",
@@ -149,7 +234,12 @@
     "number": 9,
     "question": "Was wird im Labor für Bewegungserfassung mit hoher Präzision aufgezeichnet?",
     "question_ru": "Что фиксируется с высокой точностью в лаборатории захвата движения?",
-    "anchors": ["Bewegungen", "Mimik", "Schauspieler", "werden aufgezeichnet"],
+    "anchors": [
+      "Bewegungen",
+      "Mimik",
+      "Schauspieler",
+      "werden aufgezeichnet"
+    ],
     "short_answer": "Die Bewegungen und die Mimik von Schauspielern werden mit hoher Präzision aufgezeichnet.",
     "full_answer": "Im Labor für Bewegungserfassung wird mit der Technologie der Bewegungserfassung gearbeitet. Die Bewegungen und die Mimik von Schauspielern werden mit hoher Präzision aufgezeichnet. Danach werden sie in digitalen Modellen von Figuren und Objekten wiedergegeben. Dafür wird professionelle Ausrüstung von Vicon und Faceware Technologies verwendet.",
     "full_answer_ru": "В лаборатории захвата движения работают с технологией захвата движения. Движения и мимика актёров фиксируются с высокой точностью. Затем они воспроизводятся в цифровых моделях фигур и объектов. Для этого используется профессиональное оборудование Vicon и Faceware Technologies.",
@@ -159,7 +249,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Die Bewegungen und die Mimik von Schauspielern werden mit hoher ___ aufgezeichnet.",
     "cloze_answer": "Präzision",
-    "cloze_options": ["Präzision", "Geschwindigkeit", "Lautstärke", "Spannung"]
+    "cloze_options": [
+      "Präzision",
+      "Geschwindigkeit",
+      "Lautstärke",
+      "Spannung"
+    ],
+    "short_answer_ru": "Движения и мимика актёров фиксируются с высокой точностью."
   },
   {
     "id": "L3_Q10",
@@ -167,7 +263,12 @@
     "number": 10,
     "question": "Welche Ausrüstung wird im Motion-Capture-Studio verwendet?",
     "question_ru": "Какое оборудование используется в студии Motion Capture?",
-    "anchors": ["Vicon", "Faceware Technologies", "Perception Neuron Studio", "wird verwendet"],
+    "anchors": [
+      "Vicon",
+      "Faceware Technologies",
+      "Perception Neuron Studio",
+      "wird verwendet"
+    ],
     "short_answer": "Im Motion-Capture-Studio wird professionelle Ausrüstung von Vicon und Faceware Technologies verwendet.",
     "full_answer": "Im Motion-Capture-Studio wird professionelle Ausrüstung von Vicon und Faceware Technologies verwendet. Seit 2024 wird auch ein autonomes System Perception Neuron Studio eingesetzt. Mit dieser Technik werden die Bewegungen und die Mimik von Schauspielern aufgezeichnet. Danach werden sie in digitalen Modellen wiedergegeben.",
     "full_answer_ru": "В студии Motion Capture используется профессиональное оборудование Vicon и Faceware Technologies. С 2024 года применяется также автономная система Perception Neuron Studio. С помощью этой техники фиксируются движения и мимика актёров. Затем они воспроизводятся в цифровых моделях.",
@@ -177,7 +278,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Dafür wird professionelle Ausrüstung von Vicon und ___ Technologies verwendet.",
     "cloze_answer": "Faceware",
-    "cloze_options": ["Faceware", "Microsoft", "Epson", "Oculus"]
+    "cloze_options": [
+      "Faceware",
+      "Microsoft",
+      "Epson",
+      "Oculus"
+    ],
+    "short_answer_ru": "В студии Motion Capture используется профессиональное оборудование Vicon и Faceware Technologies."
   },
   {
     "id": "L3_Q11",
@@ -185,7 +292,12 @@
     "number": 11,
     "question": "Für welche Bereiche wird die Motion-Capture-Technologie adaptiert?",
     "question_ru": "Для каких сфер адаптируется технология Motion Capture?",
-    "anchors": ["Filmindustrie", "Sport", "Medizin", "Spieleindustrie"],
+    "anchors": [
+      "Filmindustrie",
+      "Sport",
+      "Medizin",
+      "Spieleindustrie"
+    ],
     "short_answer": "Die Technologie wird für die Filmindustrie, den Sport, die Medizin und die Spieleindustrie adaptiert.",
     "full_answer": "Die Technologie der Bewegungserfassung wird für verschiedene Bereiche adaptiert. Dazu gehören die Filmindustrie, der Sport, die Medizin und die Spieleindustrie. Auch für Kampfsportarten wird sie verwendet. Die Bewegungen von Kampfsportlern werden erfasst und in Computerspielen oder Trainingssimulatoren eingesetzt.",
     "full_answer_ru": "Технология захвата движения адаптируется для разных сфер. К ним относятся киноиндустрия, спорт, медицина и игровая индустрия. Она используется и для боевых искусств. Движения спортсменов фиксируются и применяются в компьютерных играх или тренажёрах.",
@@ -195,7 +307,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Die Technologie wird für die Filmindustrie, den Sport, die Medizin und die ___ adaptiert.",
     "cloze_answer": "Spieleindustrie",
-    "cloze_options": ["Spieleindustrie", "Landwirtschaft", "Raumfahrt", "Musikindustrie"]
+    "cloze_options": [
+      "Spieleindustrie",
+      "Landwirtschaft",
+      "Raumfahrt",
+      "Musikindustrie"
+    ],
+    "short_answer_ru": "Технология адаптируется для киноиндустрии, спорта, медицины и игровой индустрии."
   },
   {
     "id": "L3_Q12",
@@ -203,7 +321,12 @@
     "number": 12,
     "question": "Was wird im Labor für immersive Technologien erforscht?",
     "question_ru": "Что исследуется в лаборатории иммерсивных технологий?",
-    "anchors": ["erweiterte Realität", "VR-Umgebungen", "AR-Anwendungen", "werden erforscht"],
+    "anchors": [
+      "erweiterte Realität",
+      "VR-Umgebungen",
+      "AR-Anwendungen",
+      "werden erforscht"
+    ],
     "short_answer": "Im Labor für immersive Technologien werden die Möglichkeiten der erweiterten Realität erforscht.",
     "full_answer": "Im Labor für immersive Technologien werden die Möglichkeiten der erweiterten Realität erforscht. Das heißt virtuelle, erweiterte und gemischte Realität. Hier werden VR-Umgebungen und AR-Anwendungen entwickelt. Außerdem werden Operatoren in simulierten Bedingungen trainiert.",
     "full_answer_ru": "В лаборатории иммерсивных технологий исследуются возможности дополненной реальности. Это виртуальная, дополненная и смешанная реальность. Здесь разрабатываются VR-среды и AR-приложения. Кроме того, операторы тренируются в симулированных условиях.",
@@ -213,7 +336,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Im Labor für immersive Technologien werden die Möglichkeiten der erweiterten Realität ___.",
     "cloze_answer": "erforscht",
-    "cloze_options": ["erforscht", "erfunden", "verkauft", "gelöscht"]
+    "cloze_options": [
+      "erforscht",
+      "erfunden",
+      "verkauft",
+      "gelöscht"
+    ],
+    "short_answer_ru": "В лаборатории иммерсивных технологий исследуются возможности дополненной реальности."
   },
   {
     "id": "L3_Q13",
@@ -221,7 +350,11 @@
     "number": 13,
     "question": "Womit wird taktiles Feedback getestet?",
     "question_ru": "С помощью чего тестируется тактильная обратная связь?",
-    "anchors": ["TACTOT-Anzüge", "wird getestet", "werden benutzt"],
+    "anchors": [
+      "TACTOT-Anzüge",
+      "wird getestet",
+      "werden benutzt"
+    ],
     "short_answer": "Taktiles Feedback wird mit speziellen TACTOT-Anzügen getestet.",
     "full_answer": "Im Labor für immersive Technologien werden Operatoren in simulierten Bedingungen trainiert. Dabei wird auch taktiles Feedback getestet. Dafür werden spezielle TACTOT-Anzüge benutzt. Das Training findet sowohl individuell als auch in Gruppen statt.",
     "full_answer_ru": "В лаборатории иммерсивных технологий операторы тренируются в симулированных условиях. При этом тестируется и тактильная обратная связь. Для этого используются специальные костюмы TACTOT. Тренировки проходят как индивидуально, так и в группах.",
@@ -231,7 +364,13 @@
     "best_for_3pts": false,
     "cloze_sentence": "Taktiles Feedback wird mit speziellen ___ getestet.",
     "cloze_answer": "TACTOT-Anzügen",
-    "cloze_options": ["TACTOT-Anzügen", "VR-Brillen", "Sensoren", "Robotern"]
+    "cloze_options": [
+      "TACTOT-Anzügen",
+      "VR-Brillen",
+      "Sensoren",
+      "Robotern"
+    ],
+    "short_answer_ru": "Тактильная обратная связь тестируется с помощью специальных костюмов TACTOT."
   },
   {
     "id": "L3_Q14",
@@ -239,7 +378,12 @@
     "number": 14,
     "question": "Welche VR-Brillen stehen den Studenten zur Verfügung?",
     "question_ru": "Какие VR-очки доступны студентам?",
-    "anchors": ["Oculus Quest", "HTC Vive Pro Eye", "HTC Vive Cosmos", "zur Verfügung"],
+    "anchors": [
+      "Oculus Quest",
+      "HTC Vive Pro Eye",
+      "HTC Vive Cosmos",
+      "zur Verfügung"
+    ],
     "short_answer": "Den Studenten stehen VR-Brillen wie Oculus Quest, HTC Vive Pro Eye und HTC Vive Cosmos zur Verfügung.",
     "full_answer": "Das Labor für immersive Technologien ist mit modernen VR-Brillen ausgestattet. Dazu gehören Oculus Quest, HTC Vive Pro Eye und HTC Vive Cosmos. Für erweiterte Realität werden Epson Moverio, Magic Leap One und Microsoft HoloLens 2 verwendet. Während der Exkursion durften die Teilnehmer die Brillen leider nicht ausprobieren.",
     "full_answer_ru": "Лаборатория иммерсивных технологий оснащена современными VR-очками. К ним относятся Oculus Quest, HTC Vive Pro Eye и HTC Vive Cosmos. Для дополненной реальности используются Epson Moverio, Magic Leap One и Microsoft HoloLens 2. Во время экскурсии участники, к сожалению, не могли опробовать очки.",
@@ -249,7 +393,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Für erweiterte Realität werden Epson Moverio, Magic Leap One und Microsoft ___ verwendet.",
     "cloze_answer": "HoloLens 2",
-    "cloze_options": ["HoloLens 2", "Quest", "Vive Cosmos", "Neuron Studio"]
+    "cloze_options": [
+      "HoloLens 2",
+      "Quest",
+      "Vive Cosmos",
+      "Neuron Studio"
+    ],
+    "short_answer_ru": "Студентам доступны VR-очки Oculus Quest, HTC Vive Pro Eye и HTC Vive Cosmos."
   },
   {
     "id": "L3_Q15",
@@ -257,7 +407,11 @@
     "number": 15,
     "question": "Wie viele Labore vereint das Zentrum „Industrie 4.0“?",
     "question_ru": "Сколько лабораторий объединяет центр «Индустрия 4.0»?",
-    "anchors": ["vier Labore", "vereint", "Fabriken der Zukunft"],
+    "anchors": [
+      "vier Labore",
+      "vereint",
+      "Fabriken der Zukunft"
+    ],
     "short_answer": "Das Zentrum „Industrie 4.0“ vereint vier Labore.",
     "full_answer": "Die Gruppe ging weiter zum interinstitutionellen Lehr- und Forschungszentrum „Industrie 4.0: Digitale robotergestützte Produktion“. Dieses Zentrum vereint vier Labore. In ihnen werden die Technologien der Fabriken der Zukunft erforscht. Im ersten Labor werden Operationen an Roboterzellen projektiert und programmiert.",
     "full_answer_ru": "Группа перешла к межвузовскому учебно-исследовательскому центру «Индустрия 4.0: цифровое роботизированное производство». Этот центр объединяет четыре лаборатории. В них исследуются технологии фабрик будущего. В первой лаборатории проектируются и программируются операции на роботизированных ячейках.",
@@ -267,7 +421,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Das Zentrum „Industrie 4.0“ vereint ___ Labore.",
     "cloze_answer": "vier",
-    "cloze_options": ["vier", "zwei", "acht", "sechzehn"]
+    "cloze_options": [
+      "vier",
+      "zwei",
+      "acht",
+      "sechzehn"
+    ],
+    "short_answer_ru": "Центр «Индустрия 4.0» объединяет четыре лаборатории."
   },
   {
     "id": "L3_Q16",
@@ -275,7 +435,12 @@
     "number": 16,
     "question": "Womit ist das erste Labor des Zentrums ausgestattet?",
     "question_ru": "Чем оснащена первая лаборатория центра?",
-    "anchors": ["acht Industrieroboter", "zwei Lager", "vier CNC-Maschinen", "ist ausgestattet"],
+    "anchors": [
+      "acht Industrieroboter",
+      "zwei Lager",
+      "vier CNC-Maschinen",
+      "ist ausgestattet"
+    ],
     "short_answer": "Das erste Labor ist mit acht Industrierobotern, zwei robotergestützten Lagern und vier CNC-Maschinen ausgestattet.",
     "full_answer": "Im ersten Labor werden Operationen an Roboterzellen projektiert und programmiert. Hier wird mit CAD-Systemen für CNC-Maschinen und mit SCADA-Systemen gearbeitet. Das Labor ist mit acht Industrierobotern, zwei robotergestützten Lagern und vier CNC-Maschinen ausgestattet. Es gehört zum Zentrum „Industrie 4.0“.",
     "full_answer_ru": "В первой лаборатории проектируются и программируются операции на роботизированных ячейках. Здесь работают с CAD-системами для станков с ЧПУ и с SCADA-системами. Лаборатория оснащена восемью промышленными роботами, двумя роботизированными складами и четырьмя станками с ЧПУ. Она входит в центр «Индустрия 4.0».",
@@ -285,7 +450,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Das Labor ist mit acht Industrierobotern, zwei robotergestützten Lagern und vier ___ ausgestattet.",
     "cloze_answer": "CNC-Maschinen",
-    "cloze_options": ["CNC-Maschinen", "3D-Druckern", "Drohnen", "Sensoren"]
+    "cloze_options": [
+      "CNC-Maschinen",
+      "3D-Druckern",
+      "Drohnen",
+      "Sensoren"
+    ],
+    "short_answer_ru": "Первая лаборатория оснащена восемью промышленными роботами, двумя роботизированными складами и четырьмя станками с ЧПУ."
   },
   {
     "id": "L3_Q17",
@@ -293,7 +464,12 @@
     "number": 17,
     "question": "Was wird im vierten Labor modelliert und erstellt?",
     "question_ru": "Что моделируется и создаётся в четвёртой лаборатории?",
-    "anchors": ["Roboterkomplexe", "virtuelle Zwillinge", "werden modelliert", "werden erstellt"],
+    "anchors": [
+      "Roboterkomplexe",
+      "virtuelle Zwillinge",
+      "werden modelliert",
+      "werden erstellt"
+    ],
     "short_answer": "Im vierten Labor werden Roboterkomplexe mathematisch modelliert und virtuelle Zwillinge von Produktionsanlagen erstellt.",
     "full_answer": "Im vierten Labor des Zentrums werden Roboterkomplexe mathematisch modelliert. Außerdem werden virtuelle Zwillinge von Produktionsanlagen erstellt. Hier kann die gesamte Fabrik am Computer simuliert werden, bevor sie in der Realität gebaut wird. Das Zentrum vereint insgesamt vier Labore.",
     "full_answer_ru": "В четвёртой лаборатории центра робототехнические комплексы моделируются математически. Кроме того, создаются виртуальные двойники производственных установок. Здесь можно смоделировать всю фабрику на компьютере, прежде чем строить её в реальности. Всего центр объединяет четыре лаборатории.",
@@ -303,7 +479,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Im vierten Labor werden virtuelle ___ von Produktionsanlagen erstellt.",
     "cloze_answer": "Zwillinge",
-    "cloze_options": ["Zwillinge", "Modelle", "Roboter", "Systeme"]
+    "cloze_options": [
+      "Zwillinge",
+      "Modelle",
+      "Roboter",
+      "Systeme"
+    ],
+    "short_answer_ru": "В четвёртой лаборатории робототехнические комплексы моделируются математически и создаются виртуальные двойники производственных установок."
   },
   {
     "id": "L3_Q18",
@@ -311,7 +493,11 @@
     "number": 18,
     "question": "Wie viele Studenten können im Zentrum gleichzeitig ausgebildet werden?",
     "question_ru": "Сколько студентов могут одновременно обучаться в центре?",
-    "anchors": ["16 bis 20", "können ausgebildet werden", "gleichzeitig"],
+    "anchors": [
+      "16 bis 20",
+      "können ausgebildet werden",
+      "gleichzeitig"
+    ],
     "short_answer": "Gleichzeitig können hier 16 bis 20 Studenten ausgebildet werden.",
     "full_answer": "Das Zentrum „Industrie 4.0“ vereint vier Labore. Im vierten Labor werden virtuelle Zwillinge von Produktionsanlagen erstellt. Gleichzeitig können hier 16 bis 20 Studenten ausgebildet werden. Das sagte Ilja am Ende der Station.",
     "full_answer_ru": "Центр «Индустрия 4.0» объединяет четыре лаборатории. В четвёртой лаборатории создаются виртуальные двойники производственных установок. Одновременно здесь могут обучаться от 16 до 20 студентов. Об этом Илья сказал в конце станции.",
@@ -321,7 +507,13 @@
     "best_for_3pts": false,
     "cloze_sentence": "Gleichzeitig können hier 16 bis ___ Studenten ausgebildet werden.",
     "cloze_answer": "20",
-    "cloze_options": ["20", "18", "24", "30"]
+    "cloze_options": [
+      "20",
+      "18",
+      "24",
+      "30"
+    ],
+    "short_answer_ru": "Одновременно здесь могут обучаться от 16 до 20 студентов."
   },
   {
     "id": "L3_Q19",
@@ -329,7 +521,12 @@
     "number": 19,
     "question": "Für welche Roboter werden komplexe Steuerungsalgorithmen entwickelt?",
     "question_ru": "Для каких роботов разрабатываются сложные алгоритмы управления?",
-    "anchors": ["Bodenroboter", "Luftroboter", "Weltraumroboter", "werden entwickelt"],
+    "anchors": [
+      "Bodenroboter",
+      "Luftroboter",
+      "Weltraumroboter",
+      "werden entwickelt"
+    ],
     "short_answer": "Komplexe Steuerungsalgorithmen werden für Boden-, Luft- und Weltraumroboter entwickelt.",
     "full_answer": "Die nächste Station war die Laborgruppe für intelligente Robotersysteme. In diesem interdisziplinären Labor werden komplexe Steuerungsalgorithmen für Roboter entwickelt. Sie sind für Boden-, Luft- und Weltraumroboter bestimmt. Außerdem wird Software für die koordinierte Arbeit von Robotergruppen erstellt.",
     "full_answer_ru": "Следующей станцией была лабораторная группа интеллектуальных робототехнических систем. В этой междисциплинарной лаборатории разрабатываются сложные алгоритмы управления роботами. Они предназначены для наземных, воздушных и космических роботов. Кроме того, создаётся программное обеспечение для скоординированной работы групп роботов.",
@@ -339,7 +536,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Komplexe Steuerungsalgorithmen werden für Boden-, Luft- und ___ entwickelt.",
     "cloze_answer": "Weltraumroboter",
-    "cloze_options": ["Weltraumroboter", "Industrieroboter", "Haushaltsroboter", "Spielzeugroboter"]
+    "cloze_options": [
+      "Weltraumroboter",
+      "Industrieroboter",
+      "Haushaltsroboter",
+      "Spielzeugroboter"
+    ],
+    "short_answer_ru": "Сложные алгоритмы управления разрабатываются для наземных, воздушных и космических роботов."
   },
   {
     "id": "L3_Q20",
@@ -347,7 +550,12 @@
     "number": 20,
     "question": "Was wird für digitales Prototyping eingesetzt?",
     "question_ru": "Что используется для цифрового прототипирования?",
-    "anchors": ["CNC-Maschinen", "3D-Drucker", "werden eingesetzt", "Prototyping"],
+    "anchors": [
+      "CNC-Maschinen",
+      "3D-Drucker",
+      "werden eingesetzt",
+      "Prototyping"
+    ],
     "short_answer": "Für digitales Prototyping werden CNC-Maschinen und 3D-Drucker eingesetzt.",
     "full_answer": "In der Laborgruppe für intelligente Robotersysteme wird auch digitales Prototyping betrieben. Dafür werden CNC-Maschinen und 3D-Drucker eingesetzt. Außerdem wird Software für die koordinierte Arbeit von Robotergruppen erstellt. Das nennt man Multiagentensysteme.",
     "full_answer_ru": "В лабораторной группе интеллектуальных робототехнических систем занимаются также цифровым прототипированием. Для этого используются станки с ЧПУ и 3D-принтеры. Кроме того, создаётся программное обеспечение для скоординированной работы групп роботов. Это называется мультиагентными системами.",
@@ -357,7 +565,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Für digitales Prototyping werden CNC-Maschinen und ___ eingesetzt.",
     "cloze_answer": "3D-Drucker",
-    "cloze_options": ["3D-Drucker", "Scanner", "Roboter", "Lasergeräte"]
+    "cloze_options": [
+      "3D-Drucker",
+      "Scanner",
+      "Roboter",
+      "Lasergeräte"
+    ],
+    "short_answer_ru": "Для цифрового прототипирования используются станки с ЧПУ и 3D-принтеры."
   },
   {
     "id": "L3_Q21",
@@ -365,7 +579,12 @@
     "number": 21,
     "question": "Was ist ein wichtiges Forschungsthema im Zentrum für Mikroelektronik?",
     "question_ru": "Какая важная тема исследований в центре микроэлектроники?",
-    "anchors": ["Zuverlässigkeit", "Lötverbindungen", "extreme Bedingungen", "hoher Norden"],
+    "anchors": [
+      "Zuverlässigkeit",
+      "Lötverbindungen",
+      "extreme Bedingungen",
+      "hoher Norden"
+    ],
     "short_answer": "Ein wichtiges Forschungsthema ist die Zuverlässigkeit von Lötverbindungen für Geräte, die unter extremen Bedingungen arbeiten müssen.",
     "full_answer": "Die Gruppe besuchte das Lehr- und Produktionszentrum für innovative Technologien in der Mikroelektronik. Dort werden technologische Prozesse für die Herstellung mikroelektronischer Bauteile auf Leiterplatten entwickelt und optimiert. Ein wichtiges Forschungsthema ist die Zuverlässigkeit von Lötverbindungen. Diese Geräte müssen unter extremen Bedingungen arbeiten, zum Beispiel im hohen Norden.",
     "full_answer_ru": "Группа посетила учебно-производственный центр инновационных технологий в микроэлектронике. Там разрабатываются и оптимизируются технологические процессы производства микроэлектронных компонентов на печатных платах. Важная тема исследований — надёжность паяных соединений. Эти устройства должны работать в экстремальных условиях, например на Крайнем Севере.",
@@ -375,7 +594,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Ein wichtiges Forschungsthema ist die Zuverlässigkeit von ___.",
     "cloze_answer": "Lötverbindungen",
-    "cloze_options": ["Lötverbindungen", "Leiterplatten", "Robotern", "Sensoren"]
+    "cloze_options": [
+      "Lötverbindungen",
+      "Leiterplatten",
+      "Robotern",
+      "Sensoren"
+    ],
+    "short_answer_ru": "Важная тема исследований — надёжность паяных соединений для устройств, которым предстоит работать в экстремальных условиях."
   },
   {
     "id": "L3_Q22",
@@ -383,7 +608,11 @@
     "number": 22,
     "question": "Welches Steuerungssystem steuert die robotergestützte Ausrüstung?",
     "question_ru": "Какая система управления управляет роботизированным оборудованием?",
-    "anchors": ["DCS APROL", "verteiltes Steuerungssystem", "wird gesteuert"],
+    "anchors": [
+      "DCS APROL",
+      "verteiltes Steuerungssystem",
+      "wird gesteuert"
+    ],
     "short_answer": "Die robotergestützte Ausrüstung wird von einem verteilten Steuerungssystem DCS APROL gesteuert.",
     "full_answer": "Das Zentrum für Mikroelektronik ist mit robotergestützter Ausrüstung ausgestattet. Diese Ausrüstung wird von einem verteilten Steuerungssystem DCS APROL gesteuert. Es gibt eine Linie für Oberflächenmontage. Außerdem gibt es Arbeitsplätze für manuelle Montage und Reparatur.",
     "full_answer_ru": "Центр микроэлектроники оснащён роботизированным оборудованием. Этим оборудованием управляет распределённая система управления DCS APROL. Есть линия поверхностного монтажа. Кроме того, есть рабочие места для ручной сборки и ремонта.",
@@ -393,7 +622,13 @@
     "best_for_3pts": false,
     "cloze_sentence": "Die Ausrüstung wird von einem verteilten Steuerungssystem DCS APROL ___.",
     "cloze_answer": "gesteuert",
-    "cloze_options": ["gesteuert", "entwickelt", "eröffnet", "verkauft"]
+    "cloze_options": [
+      "gesteuert",
+      "entwickelt",
+      "eröffnet",
+      "verkauft"
+    ],
+    "short_answer_ru": "Роботизированным оборудованием управляет распределённая система управления DCS APROL."
   },
   {
     "id": "L3_Q23",
@@ -401,7 +636,12 @@
     "number": 23,
     "question": "Was wird im Kosmozentr erforscht?",
     "question_ru": "Что исследуется в Космоцентре?",
-    "anchors": ["Fernerkundung der Erde", "Weltraum", "wird erforscht", "wird überwacht"],
+    "anchors": [
+      "Fernerkundung der Erde",
+      "Weltraum",
+      "wird erforscht",
+      "wird überwacht"
+    ],
     "short_answer": "Im Kosmozentr wird die Fernerkundung der Erde aus dem Weltraum erforscht.",
     "full_answer": "Die sechste Station war der Lehr- und Forschungskomplex für Weltraummonitoring, der „Kosmozentr“. Hier wird die Fernerkundung der Erde aus dem Weltraum erforscht. Der Zustand von Raumfahrzeugen im erdnahen Raum wird überwacht. Außerdem wird an Radarlokation, Radionavigation und kosmischen Kommunikationssystemen geforscht.",
     "full_answer_ru": "Шестой станцией был учебно-исследовательский комплекс космического мониторинга — «Космоцентр». Здесь исследуется дистанционное зондирование Земли из космоса. Отслеживается состояние космических аппаратов в околоземном пространстве. Кроме того, ведутся исследования радиолокации, радионавигации и космических систем связи.",
@@ -411,7 +651,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Im Kosmozentr wird die Fernerkundung der Erde aus dem ___ erforscht.",
     "cloze_answer": "Weltraum",
-    "cloze_options": ["Weltraum", "Labor", "Alltag", "Wasser"]
+    "cloze_options": [
+      "Weltraum",
+      "Labor",
+      "Alltag",
+      "Wasser"
+    ],
+    "short_answer_ru": "В Космоцентре исследуется дистанционное зондирование Земли из космоса."
   },
   {
     "id": "L3_Q24",
@@ -419,7 +665,11 @@
     "number": 24,
     "question": "Mit welcher Organisation ist der Kosmozentr integriert?",
     "question_ru": "С какой организацией интегрирован Космоцентр?",
-    "anchors": ["Roskosmos", "Satellitengruppe", "ist integriert"],
+    "anchors": [
+      "Roskosmos",
+      "Satellitengruppe",
+      "ist integriert"
+    ],
     "short_answer": "Der Kosmozentr ist mit Roskosmos und den Systemen zur Kontrolle der Satellitengruppe integriert.",
     "full_answer": "Der Kosmozentr ist ein Lehr- und Forschungskomplex für Weltraummonitoring. Er ist mit Roskosmos und den Systemen zur Kontrolle der Satellitengruppe integriert. Zum Zentrum gehören vier Lehr- und zwei Forschungslabore. Hier werden auch die Umwelt und der Weltraum beobachtet.",
     "full_answer_ru": "Космоцентр — это учебно-исследовательский комплекс космического мониторинга. Он интегрирован с Роскосмосом и системами контроля спутниковой группировки. В состав центра входят четыре учебные и две исследовательские лаборатории. Здесь наблюдают также за окружающей средой и космосом.",
@@ -429,7 +679,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Der Kosmozentr ist mit ___ und den Systemen zur Kontrolle der Satellitengruppe integriert.",
     "cloze_answer": "Roskosmos",
-    "cloze_options": ["Roskosmos", "BI.ZONE", "Vicon", "Faceware"]
+    "cloze_options": [
+      "Roskosmos",
+      "BI.ZONE",
+      "Vicon",
+      "Faceware"
+    ],
+    "short_answer_ru": "Космоцентр интегрирован с Роскосмосом и системами контроля спутниковой группировки."
   },
   {
     "id": "L3_Q25",
@@ -437,7 +693,12 @@
     "number": 25,
     "question": "Womit sind die Labore des Kosmozentrs ausgestattet?",
     "question_ru": "Чем оснащены лаборатории Космоцентра?",
-    "anchors": ["Hochfrequenzgeneratoren", "Spektrumanalysatoren", "sind ausgestattet", "Prototyping"],
+    "anchors": [
+      "Hochfrequenzgeneratoren",
+      "Spektrumanalysatoren",
+      "sind ausgestattet",
+      "Prototyping"
+    ],
     "short_answer": "Die Labore des Kosmozentrs sind mit Hochfrequenzgeneratoren, Spektrumanalysatoren und Software-Hardware-Komplexen für das Prototyping von Funkkommunikationsmitteln ausgestattet.",
     "full_answer": "Zum Kosmozentr gehören vier Lehr- und zwei Forschungslabore. Diese Labore sind mit Hochfrequenzgeneratoren und Spektrumanalysatoren ausgestattet. Außerdem gibt es Software-Hardware-Komplexe für das Prototyping von Funkkommunikationsmitteln. Hier wird an Radarlokation und Radionavigation geforscht.",
     "full_answer_ru": "В состав Космоцентра входят четыре учебные и две исследовательские лаборатории. Эти лаборатории оснащены высокочастотными генераторами и спектроанализаторами. Кроме того, есть программно-аппаратные комплексы для прототипирования средств радиосвязи. Здесь ведутся исследования радиолокации и радионавигации.",
@@ -447,7 +708,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Die Labore sind mit Hochfrequenzgeneratoren und ___ ausgestattet.",
     "cloze_answer": "Spektrumanalysatoren",
-    "cloze_options": ["Spektrumanalysatoren", "3D-Druckern", "Robotern", "VR-Brillen"]
+    "cloze_options": [
+      "Spektrumanalysatoren",
+      "3D-Druckern",
+      "Robotern",
+      "VR-Brillen"
+    ],
+    "short_answer_ru": "Лаборатории Космоцентра оснащены высокочастотными генераторами, спектроанализаторами и программно-аппаратными комплексами для прототипирования средств радиосвязи."
   },
   {
     "id": "L3_Q26",
@@ -455,7 +722,12 @@
     "number": 26,
     "question": "Mit welchem Unternehmen wurde die Megalaborgruppe gegründet?",
     "question_ru": "С какой компанией была основана мегалаборатория?",
-    "anchors": ["BI.ZONE", "wurde gegründet", "Megalaborgruppe", "Cybersicherheit"],
+    "anchors": [
+      "BI.ZONE",
+      "wurde gegründet",
+      "Megalaborgruppe",
+      "Cybersicherheit"
+    ],
     "short_answer": "Die Megalaborgruppe für Cyberbedrohungsforschung wurde gemeinsam mit dem Unternehmen BI.ZONE gegründet.",
     "full_answer": "Die letzte Station war die Megalaborgruppe für Cyberbedrohungsforschung. Diese Megalaborgruppe wurde gemeinsam mit dem Unternehmen BI.ZONE gegründet. Hier wird der gesamte Zyklus der Cybersicherheit abgedeckt. Ilja war besonders stolz, denn hier studierte er selbst.",
     "full_answer_ru": "Последней станцией была мегалабораторная группа по исследованию киберугроз. Эта мегалаборатория была основана совместно с компанией BI.ZONE. Здесь охватывается весь цикл кибербезопасности. Илья был особенно горд, ведь здесь он сам учился.",
@@ -465,7 +737,13 @@
     "best_for_3pts": false,
     "cloze_sentence": "Die Megalaborgruppe wurde gemeinsam mit dem Unternehmen ___ gegründet.",
     "cloze_answer": "BI.ZONE",
-    "cloze_options": ["BI.ZONE", "Roskosmos", "Vicon", "DCS APROL"]
+    "cloze_options": [
+      "BI.ZONE",
+      "Roskosmos",
+      "Vicon",
+      "DCS APROL"
+    ],
+    "short_answer_ru": "Мегалаборатория по исследованию киберугроз была основана совместно с компанией BI.ZONE."
   },
   {
     "id": "L3_Q27",
@@ -473,7 +751,12 @@
     "number": 27,
     "question": "Was wird im Cyberpolygon modelliert und durchgeführt?",
     "question_ru": "Что моделируется и проводится на Киберполигоне?",
-    "anchors": ["Cyberangriffe", "Penetrationstests", "werden modelliert", "werden durchgeführt"],
+    "anchors": [
+      "Cyberangriffe",
+      "Penetrationstests",
+      "werden modelliert",
+      "werden durchgeführt"
+    ],
     "short_answer": "Im Cyberpolygon werden Cyberangriffe modelliert, Penetrationstests durchgeführt und Verfahren zur Reaktion auf Sicherheitsvorfälle trainiert.",
     "full_answer": "Die Megalaborgruppe deckt den gesamten Zyklus der Cybersicherheit ab. Im Cyberpolygon werden Cyberangriffe modelliert. Dort werden auch Penetrationstests durchgeführt. Außerdem werden Verfahren zur Reaktion auf Sicherheitsvorfälle trainiert.",
     "full_answer_ru": "Мегалаборатория охватывает весь цикл кибербезопасности. На Киберполигоне моделируются кибератаки. Там также проводятся тесты на проникновение. Кроме того, отрабатываются процедуры реагирования на инциденты безопасности.",
@@ -483,7 +766,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "Im Cyberpolygon werden Cyberangriffe modelliert und ___ durchgeführt.",
     "cloze_answer": "Penetrationstests",
-    "cloze_options": ["Penetrationstests", "Vorlesungen", "Exkursionen", "Experimente"]
+    "cloze_options": [
+      "Penetrationstests",
+      "Vorlesungen",
+      "Exkursionen",
+      "Experimente"
+    ],
+    "short_answer_ru": "На Киберполигоне моделируются кибератаки, проводятся тесты на проникновение и отрабатываются процедуры реагирования на инциденты безопасности."
   },
   {
     "id": "L3_Q28",
@@ -491,7 +780,12 @@
     "number": 28,
     "question": "Was wird in der Laborgruppe für KI-Cybersicherheitstests gesucht?",
     "question_ru": "Что ищут в лабораторной группе тестирования кибербезопасности ИИ?",
-    "anchors": ["Schwachstellen", "künstliche Intelligenz", "werden gesucht", "werden geschützt"],
+    "anchors": [
+      "Schwachstellen",
+      "künstliche Intelligenz",
+      "werden gesucht",
+      "werden geschützt"
+    ],
     "short_answer": "In der Laborgruppe für KI-Cybersicherheitstests werden Schwachstellen in Systemen der künstlichen Intelligenz gesucht.",
     "full_answer": "In der Laborgruppe für KI-Cybersicherheitstests werden Schwachstellen in Systemen der künstlichen Intelligenz gesucht. KI-Modelle werden geschützt. Die Vertraulichkeit von Daten wird sichergestellt. Dafür werden leistungsstarke Computer mit Grafikbeschleunigern eingesetzt.",
     "full_answer_ru": "В лабораторной группе тестирования кибербезопасности ИИ ищут уязвимости в системах искусственного интеллекта. Модели ИИ защищаются. Обеспечивается конфиденциальность данных. Для этого используются мощные компьютеры с графическими ускорителями.",
@@ -501,7 +795,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "In der Laborgruppe für KI-Cybersicherheitstests werden ___ in Systemen der künstlichen Intelligenz gesucht.",
     "cloze_answer": "Schwachstellen",
-    "cloze_options": ["Schwachstellen", "Roboter", "Datenbanken", "Algorithmen"]
+    "cloze_options": [
+      "Schwachstellen",
+      "Roboter",
+      "Datenbanken",
+      "Algorithmen"
+    ],
+    "short_answer_ru": "В лабораторной группе тестирования кибербезопасности ИИ ищут уязвимости в системах искусственного интеллекта."
   },
   {
     "id": "L3_Q29",
@@ -509,7 +809,12 @@
     "number": 29,
     "question": "Nach welchem Prinzip wird in der Laborgruppe für geschützte Software gearbeitet?",
     "question_ru": "По какому принципу работают в лабораторной группе защищённого ПО?",
-    "anchors": ["DevSecOps", "SAST", "DAST", "wird gearbeitet"],
+    "anchors": [
+      "DevSecOps",
+      "SAST",
+      "DAST",
+      "wird gearbeitet"
+    ],
     "short_answer": "In der Laborgruppe für Analyse und Entwicklung geschützter Software wird nach dem DevSecOps-Prinzip gearbeitet.",
     "full_answer": "In der Laborgruppe für Analyse und Entwicklung geschützter Software wird nach dem DevSecOps-Prinzip gearbeitet. Schwachstellen werden mit SAST- und DAST-Methoden gesucht. Hier wird angriffsresistente Software entwickelt. Die Labore sind mit Code-Analysatoren und Plattformen für dynamisches Testen ausgestattet.",
     "full_answer_ru": "В лабораторной группе анализа и разработки защищённого ПО работают по принципу DevSecOps. Уязвимости ищутся методами SAST и DAST. Здесь разрабатывается устойчивое к атакам программное обеспечение. Лаборатории оснащены анализаторами кода и платформами для динамического тестирования.",
@@ -519,7 +824,13 @@
     "best_for_3pts": true,
     "cloze_sentence": "In der Laborgruppe für geschützte Software wird nach dem ___-Prinzip gearbeitet.",
     "cloze_answer": "DevSecOps",
-    "cloze_options": ["DevSecOps", "Industrie 4.0", "Multiagenten", "DCS APROL"]
+    "cloze_options": [
+      "DevSecOps",
+      "Industrie 4.0",
+      "Multiagenten",
+      "DCS APROL"
+    ],
+    "short_answer_ru": "В лабораторной группе анализа и разработки защищённого ПО работают по принципу DevSecOps."
   },
   {
     "id": "L3_Q30",
@@ -527,7 +838,12 @@
     "number": 30,
     "question": "Wie bewertete der Student aus Nowosibirsk die Exkursion?",
     "question_ru": "Как студент из Новосибирска оценил экскурсию?",
-    "anchors": ["beeindruckt", "höchstes Niveau", "sagte", "applaudierten"],
+    "anchors": [
+      "beeindruckt",
+      "höchstes Niveau",
+      "sagte",
+      "applaudierten"
+    ],
     "short_answer": "Der Student aus Nowosibirsk war von der Exkursion beeindruckt und lobte das hohe Forschungsniveau.",
     "full_answer": "Am Ende der Exkursion applaudierten die Teilnehmer. Ein Student aus Nowosibirsk sagte: „Vielen Dank für die interessante Führung!“ Er war beeindruckt und betonte, dass an der RTU MIREA wirklich auf höchstem Niveau geforscht wird. Eine Studentin aus Kasan fügte hinzu, dass alles so gut auf Deutsch erklärt wurde.",
     "full_answer_ru": "В конце экскурсии участники аплодировали. Студент из Новосибирска сказал: «Большое спасибо за интересную экскурсию!» Он был впечатлён и подчеркнул, что в РТУ МИРЭА действительно исследования ведутся на высочайшем уровне. Студентка из Казани добавила, что всё было так хорошо объяснено на немецком.",
@@ -537,6 +853,12 @@
     "best_for_3pts": true,
     "cloze_sentence": "Der Student aus Nowosibirsk war von der Exkursion ___.",
     "cloze_answer": "beeindruckt",
-    "cloze_options": ["beeindruckt", "enttäuscht", "gelangweilt", "überrascht"]
+    "cloze_options": [
+      "beeindruckt",
+      "enttäuscht",
+      "gelangweilt",
+      "überrascht"
+    ],
+    "short_answer_ru": "Студент из Новосибирска был впечатлён экскурсией и высоко оценил уровень исследований."
   }
 ]
